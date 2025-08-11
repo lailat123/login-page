@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEBSITE WITH LOGIN</title>
+    <style>
+      body {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    background: coral;
+    display: flex;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+}
+.login-containner {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgb(0,0,0,0.2);
+    width: 300px;
+}
+.login-containner h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.input-box {
+    margin-bottom: 15px;
+}
+.input-box label {
+    display: block;
+    margin-bottom: 5px;
+}
+.input-box input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+button {
+    width: 100%;
+    padding: 10px;
+    background: #28a745;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover {
+    background: #218838;
+}
+.error {
+    color: red;
+    front-size: 14px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}  
+    </style>
+</head>
+<body>
+  <div class="login-containner">
+    <h2>login</h2>
+    <div class="input-box>
+        <label for="username">username(Email)</label>
+    <input type="text" id="username"placaholder="Enter your Email">
+    </div>
+    <div class="input-box">
+        <label>password</label>
+        <input type="password" id="password"placaholder="Enter password">
+    </div>
+    <div id="errorMsg" class="error"></div>
+    <button onclick="login()"
+    >login</button>
+  </div>
+  <script>
+function login() {
+   let username=document.getElementById("username").value.trim(); 
+   let password= document.getElementById("password").value.trim();
+   let errorMsg= document.getElementById("errorMsg");
+   if (username ==="|| passwod ===") {
+    errorMsg.textContent= "please fill in all fields!";
+   } else {
+    errorMsg.textContent= "";
+    alert("login successful!Username/Email:" + username +"Password:" +password);
+   }
+   }
+  </script>  
+</body>
+</html>
